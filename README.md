@@ -1,93 +1,120 @@
-# Frimware-Solution-Internship
-Embedded Systems Internship – Practical Experiments, Circuit Diagrams and Source Code
-# Firmware Solution Internship
+# Embedded Systems Internship | Firmware Solutions
 
-### Embedded Systems Internship – Practical Experiments, Circuit Diagrams and Source Code
+**Internship Portfolio | ESP32 | Embedded C | Hardware Interfacing**
 
-Welcome to my **Embedded Systems Internship Repository**!
+Welcome to my Embedded Systems Internship portfolio!
 
-This repository documents the practical experiments and hands-on learning activities from my internship at **Firmware Solutions**.
+This repository documents my learning journey, practical experiments, source code, circuit diagrams, and technical documentation developed during my internship at **Firmware Solutions**.
 
-The experiments focus on understanding microcontrollers, GPIO operations, electronic components, interfacing and basic embedded system programming using the **ESP32 development board**.
+My objective was to understand embedded systems fundamentals and gain practical experience in programming, interfacing, and working with the ESP32 microcontroller.
 
-## 🛠️ Hardware & Software
+---
 
-- **Microcontroller:** ESP32 Development Board
-- **Programming Language:** Embedded C / Arduino Framework
-- **IDE:** Arduino IDE
-- **Hardware Components:** LEDs, Push Buttons, Sensors and LCD
-- **Circuit Design:** Practical circuit connections and diagrams
+## About the Internship
 
-## 📚 Experiments
+| Detail | Information |
+|---|---|
+| Organization | Firmware Solutions |
+| Domain | Embedded Systems |
+| Microcontroller | ESP32 |
+| Programming Language | C/C++ (Arduino framework) |
+| Development Platform | Arduino IDE |
+| Hardware | ESP32 and interfacing components |
 
-The following experiments are documented in this repository.
+---
 
-| No. | Experiment | Status |
-|---|---|---|
-| 01 | Single LED Blinking using ESP32 | Completed |
-| 02 | Two LED Blinking using ESP32 | Completed |
-| 03 | Multiple LED Blinking using ESP32 | Completed |
-| 04 | ESP32 Digital Dice | Completed |
+## Experiments
 
-## 📂 Repository Structure
+The repository is organized into individual experiment folders. Each folder contains the available source code, circuit diagram, and documentation.
 
-Each experiment is organized with its corresponding documentation and resources.
+| No. | Experiment |
+|---|---|
+| 01 | Single LED Blinking |
+| 02 | Two LED Blinking |
+| 03 | Multiple LED Blinking |
+| 04 | Push Button Controlled LED |
+| 05 | Potentiometer-Based LED Brightness Control |
+| 06 | Traffic Light Controller |
+| 07 | Ultrasonic Distance Measurement |
+| 08 | IR Sensor Interfacing |
+| 09 | LCD Interfacing |
+| 10 | ESP32 Digital Dice – Version 1.0 |
+| 11 | ESP32 Voting Machine |
+
+**Note:** The experiment list represents the documented topics in this portfolio. Implementation and completion status should be verified against the original hardware work and evidence.
+
+---
+
+## Repository Structure
 
 ```text
 Firmware-Solution-Internship/
 │
-├── README.md
+├── 01_Single_LED_Blinking/
+├── 02_Two_LED_Blinking/
+├── 03_Multiple_LED_Blinking/
+├── 04_Push-Button-Controlled-LED/
+├── 05_Potentiometer_LED_Brightness/
+├── 06_Traffic_Light_Controller/
+├── 07_Ultrasonic_Distance_Measurement/
+├── 08_IR_Sensor_Interfacing/
+├── 09_LCD_Interfacing/
+├── 10_ESP32_Digital_Dice/
+├── 11_ESP32_Voting_Machine/
 │
-├── 01-Single-LED-Blinking/
-│   ├── Circuit-Diagram.png
-│   └── Source-Code.ino
+├── References/
 │
-├── 02-Two-LED-Blinking/
-│   ├── Circuit-Diagram.png
-│   └── Source-Code.ino
+├── Internship_Documents/
+│   ├── Internship_Overview.pdf
+│   └── Internship_Experiments_Complete.pdf
 │
-├── 03-Multiple-LED-Blinking/
-│   ├── Circuit-Diagram.png
-│   └── Source-Code.ino
-│
-└── 04-ESP32-Digital-Dice/
-    ├── Circuit-Diagram.png
-    └── Source-Code.ino
+└── README.md
 ```
-
-## 🎯 Learning Objectives
-
-- Understanding ESP32 architecture and GPIO pins.
-- Learning digital input and output operations.
-- Understanding LED interfacing and control.
-- Practicing embedded C programming.
-- Understanding hardware connections and circuit diagrams.
-- Developing practical embedded systems knowledge.
-
-## 💡 Internship Experience
-
-This internship provided an opportunity to explore practical embedded systems concepts and understand how software interacts with electronic hardware.
-
-Through these experiments, I gained exposure to microcontroller programming, circuit connections, debugging and hardware interfacing.
-
-## 🚀 Future Learning
-
-I aim to continue developing my knowledge in:
-
-- Embedded Systems
-- Microcontrollers
-- Sensor Interfacing
-- IoT Development
-- Robotics and Automation
-
-## 👨‍💻 Author
-
-**Saran S**
-
-Electronics and Communication Engineering (ECE)
-
-Embedded Systems | Robotics | Automation
 
 ---
 
-⭐ This repository represents my learning journey and practical exposure to Embedded Systems.
+## Documentation
+
+Additional internship documents are available here:
+
+- [Internship Documents](./Internship_Documents/)
+- [Reference Materials](./References/)
+
+The documentation folder contains the internship overview and consolidated experiment documentation.
+
+---
+
+## Skills and Concepts Explored
+
+- ESP32 microcontroller fundamentals
+- Arduino IDE programming
+- Digital input and output
+- LED interfacing
+- Push-button interfacing
+- Sensor interfacing
+- LCD interfacing
+- Basic embedded system development
+- Hardware and software integration
+- Circuit understanding and debugging
+
+---
+
+## Learning Outcomes
+
+Through this internship, I explored how embedded software interacts with physical hardware.
+
+I gained practical exposure to microcontroller programming, component interfacing, circuit understanding, and documenting technical experiments.
+
+This experience strengthened my interest in Embedded Systems, Firmware Development, Robotics, and Automation.
+
+---
+
+## Connect
+
+**GitHub:** [My GitHub Profile](https://github.com/saranece271722-sketch)
+
+**Repository:** [Firmware-Solution-Internship](https://github.com/saranece271722-sketch/Firmware-Solution-Internship)
+
+---
+
+*Learning by building. Improving through experimentation. Moving towards Embedded Systems and Robotics.*
