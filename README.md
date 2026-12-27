@@ -1,31 +1,31 @@
-# Embedded Systems Internship | Firmware Solutions
-
-**Internship Portfolio | ESP32 | Embedded C | Hardware Interfacing**
+# Embedded Systems Internship Portfolio
+### Firmware Solutions | ESP32 | Firmware Development
 
 Welcome to my Embedded Systems Internship portfolio!
 
-This repository documents my learning journey, practical experiments, source code, circuit diagrams, and technical documentation developed during my internship at **Firmware Solutions**.
+This repository documents my practical learning journey during my internship at **Firmware Solutions**. It contains experiment documentation, ESP32 source code, circuit diagrams, technical references, and internship reports.
 
-My objective was to understand embedded systems fundamentals and gain practical experience in programming, interfacing, and working with the ESP32 microcontroller.
+My focus was to understand embedded systems fundamentals through practical hardware interfacing and microcontroller programming using the **ESP32 development board**.
 
 ---
 
-## About the Internship
+## Internship Overview
 
-| Detail | Information |
+| Category | Details |
 |---|---|
 | Organization | Firmware Solutions |
 | Domain | Embedded Systems |
 | Microcontroller | ESP32 |
-| Programming Language | C/C++ (Arduino framework) |
-| Development Platform | Arduino IDE |
-| Hardware | ESP32 and interfacing components |
+| Programming Language | C/C++ |
+| Development Environment | Arduino IDE |
+| Hardware Platform | ESP32 Development Board |
+| Internship Focus | Microcontroller Programming and Hardware Interfacing |
 
 ---
 
-## Experiments
+## Practical Experiments
 
-The repository is organized into individual experiment folders. Each folder contains the available source code, circuit diagram, and documentation.
+The repository documents the following 11 experiments:
 
 | No. | Experiment |
 |---|---|
@@ -38,83 +38,80 @@ The repository is organized into individual experiment folders. Each folder cont
 | 07 | Ultrasonic Distance Measurement |
 | 08 | IR Sensor Interfacing |
 | 09 | LCD Interfacing |
-| 10 | ESP32 Digital Dice – Version 1.0 |
+| 10 | ESP32 Digital Dice |
 | 11 | ESP32 Voting Machine |
 
-**Note:** The experiment list represents the documented topics in this portfolio. Implementation and completion status should be verified against the original hardware work and evidence.
+Each experiment has its own folder containing the available technical documentation, circuit diagram, and source code.
 
 ---
 
-## Repository Structure
-
-```text
-Firmware-Solution-Internship/
-│
-├── 01_Single_LED_Blinking/
-├── 02_Two_LED_Blinking/
-├── 03_Multiple_LED_Blinking/
-├── 04_Push-Button-Controlled-LED/
-├── 05_Potentiometer_LED_Brightness/
-├── 06_Traffic_Light_Controller/
-├── 07_Ultrasonic_Distance_Measurement/
-├── 08_IR_Sensor_Interfacing/
-├── 09_LCD_Interfacing/
-├── 10_ESP32_Digital_Dice/
-├── 11_ESP32_Voting_Machine/
-│
-├── References/
-│
-├── Internship_Documents/
-│   ├── Internship_Overview.pdf
-│   └── Internship_Experiments_Complete.pdf
-│
-└── README.md
-```
-
----
-
-## Documentation
-
-Additional internship documents are available here:
-
-- [Internship Documents](./Internship_Documents/)
-- [Reference Materials](./References/)
-
-The documentation folder contains the internship overview and consolidated experiment documentation.
-
----
-
-## Skills and Concepts Explored
+## Technical Skills Explored
 
 - ESP32 microcontroller fundamentals
-- Arduino IDE programming
-- Digital input and output
-- LED interfacing
+- Embedded C/C++ programming
+- Digital input and output operations
+- LED interfacing and control
 - Push-button interfacing
 - Sensor interfacing
 - LCD interfacing
-- Basic embedded system development
 - Hardware and software integration
 - Circuit understanding and debugging
+- Embedded system documentation
+
+---
+
+## Repository Organization
+
+| Folder / File | Description |
+|---|---|
+| Experiment folders 01–11 | Individual experiment documentation and implementation files |
+| `References/` | ESP32 pinout and component reference materials |
+| `Internship_Documents/` | Internship overview and consolidated experiment documentation |
+| `README.md` | Main repository documentation |
+
+---
+
+## Internship Documentation
+
+The following documents provide additional information about my internship:
+
+- [Internship Overview](./Internship_Documents/Internship_Overview.pdf)
+- [Complete Internship Experiments](./Internship_Documents/Internship_Experiments_Complete.pdf)
+- [Technical References](./References/)
 
 ---
 
 ## Learning Outcomes
 
-Through this internship, I explored how embedded software interacts with physical hardware.
+This internship helped me explore the relationship between embedded software and physical hardware.
 
-I gained practical exposure to microcontroller programming, component interfacing, circuit understanding, and documenting technical experiments.
+I gained practical exposure to ESP32 programming, electronic component interfacing, sensor-based applications, circuit connections, and technical documentation.
 
-This experience strengthened my interest in Embedded Systems, Firmware Development, Robotics, and Automation.
+It strengthened my interest in:
 
----
-
-## Connect
-
-**GitHub:** [My GitHub Profile](https://github.com/saranece271722-sketch)
-
-**Repository:** [Firmware-Solution-Internship](https://github.com/saranece271722-sketch/Firmware-Solution-Internship)
+- Embedded Systems
+- Firmware Development
+- Robotics and Automation
+- Microcontroller-Based Applications
+- Hardware and Software Integration
 
 ---
 
-*Learning by building. Improving through experimentation. Moving towards Embedded Systems and Robotics.*
+## About My Learning Journey
+
+I believe engineering is not just about learning concepts; it is about understanding how those concepts work in real-world applications.
+
+This repository represents my practical learning, experimentation, and continuous improvement in the Embedded Systems domain.
+
+---
+
+## Connect With Me
+
+**GitHub Profile:** [Saran S](https://github.com/saranece271722-sketch)
+
+**Internship Repository:** [Firmware-Solution-Internship](https://github.com/saranece271722-sketch/Firmware-Solution-Internship)
+
+---
+
+*Learn the fundamentals. Build with hardware. Develop through experimentation.*
+
